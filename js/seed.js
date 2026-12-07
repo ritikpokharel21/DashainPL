@@ -46,6 +46,7 @@ players: [
   {id:'p_alin', name:'Alin', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
     {id:'p_abin', zelle:'(225) 441-1070', name:'Abin', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
     {id:'p_hari', name:'Hari', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
+    {id:'p_gaurab', name:'Gaurab', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
 ],
 couples: [
   ['p_reji','p_ritik'],
@@ -93,7 +94,8 @@ days: [
   {id:'day37', label:'Day 37', date:'2026-11-21', note:'Nov 21', settled:true},
   {id:'day38', label:'Day 38', date:'2026-11-23', note:'Nov 23', settled:true},
   {id:'day39', label:'Day 39', date:'2026-11-24', note:'Nov 24', settled:true},
-  {id:'day40', label:'Day 40', date:'2026-11-25', note:'Nov 25', settled:true}
+  {id:'day40', label:'Day 40', date:'2026-11-25', note:'Nov 25', settled:true},
+  {id:'day41', label:'Day 41', date:'2026-12-06', note:'Dec 6', settled:true}
 ],
 games: [
 /* ---------- DAY 1 ---------- */
@@ -1959,5 +1961,132 @@ games: [
   {n:3, w:'p_sunil', s:[[-9,'s'],[6,'s'],[6,'s'],[23,'s'],[-26,'u']]},
   {n:4, w:'p_saram', s:[[8,'s'],[-34,'u'],[-34,'u'],[-2,'s'],[62,'s']]},
   {n:5, w:'p_saram', s:[[-55,'u'],[-55,'u'],[-55,'u'],[12,'s'],[153,'s']]}
+ ]},
+{id:'g_d41_1', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-04', partial:true, note:'Dec 4, 10:47 PM table (games 1-9 not in screenshot; totals complete)',
+ playerIds:['p_dibi','p_ashu','p_nitesh','p_sandeep','p_sanka','p_ranj'],
+ totals:{p_dibi:-274,p_ashu:225,p_nitesh:248,p_sandeep:-79,p_sanka:-1,p_ranj:-119},
+ rounds:[
+  {n:10, w:'p_ashu', s:[[-8,'s'],[91,'s'],[16,'s'],[-33,'u'],[-33,'u'],[-33,'u']]},
+  {n:11, w:'p_sandeep', s:[[-43,'u'],[12,'s'],[18,'s'],[68,'s'],[-43,'u'],[-12,'s']]},
+  {n:12, w:'p_ranj', s:[[-45,'u'],[70,'s'],[34,'s'],[-45,'u'],[-45,'u'],[31,'s']]},
+  {n:13, w:'p_ashu', s:[[-31,'s'],[116,'s'],[29,'s'],[-38,'u'],[-38,'u'],[-38,'u']]},
+  {n:14, w:'p_ranj', s:[[-29,'u'],[-29,'u'],[50,'s'],[-29,'u'],[-29,'u'],[66,'s']]},
+  {n:15, w:'p_dibi', s:[[54,'s'],[-12,'s'],[-54,'s'],[-30,'s'],[24,'s'],[18,'s']]},
+  {n:16, w:'p_sandeep', s:[[-38,'u'],[-38,'u'],[-13,'s'],[165,'s'],[-38,'u'],[-38,'u']]},
+  {n:17, w:'p_ashu', s:[[-40,'u'],[84,'s'],[9,'s'],[-40,'u'],[27,'s'],[-40,'u']]},
+  {n:18, w:'p_nitesh', s:[[-5,'s'],[19,'s'],[50,'s'],[-23,'s'],[-60,'u'],[19,'s']]}
+ ]},
+{id:'g_d41_2', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-04', note:'Dec 4, 11:10 PM table',
+ playerIds:['p_reji','p_bijay','p_bipin','p_saram','p_ritik'],
+ totals:{p_reji:-99,p_bijay:-55,p_bipin:-37,p_saram:9,p_ritik:182},
+ rounds:[
+  {n:1, w:'p_ritik', s:[[-5,'s'],[-37,'u'],[-37,'u'],[5,'s'],[74,'s']]},
+  {n:2, w:'p_ritik', s:[[-27,'u'],[30,'s'],[-10,'s'],[-27,'u'],[34,'s']]},
+  {n:3, w:'p_saram', s:[[-31,'u'],[-14,'s'],[-31,'u'],[40,'s'],[36,'s']]},
+  {n:4, w:'p_reji', s:[[20,'s'],[-20,'s'],[30,'s'],[-35,'s'],[5,'s']]},
+  {n:5, w:'p_ritik', s:[[-56,'u'],[-14,'s'],[11,'s'],[26,'s'],[33,'s']]}
+ ]},
+{id:'g_d41_3', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 12:22 AM table',
+ playerIds:['p_reji','p_bijay','p_bipin','p_saram','p_ritik'],
+ totals:{p_reji:-223,p_bijay:37,p_bipin:120,p_saram:202,p_ritik:-136},
+ rounds:[
+  {n:1, w:'p_bipin', s:[[-64,'u'],[-32,'s'],[125,'s'],[28,'s'],[-57,'s']]},
+  {n:2, w:'p_bijay', s:[[-31,'s'],[73,'s'],[-38,'u'],[34,'s'],[-38,'u']]},
+  {n:3, w:'p_saram', s:[[-44,'u'],[48,'s'],[-44,'u'],[84,'s'],[-44,'u']]},
+  {n:4, w:'p_bipin', s:[[-44,'u'],[-12,'s'],[85,'s'],[-37,'s'],[8,'s']]},
+  {n:5, w:'p_saram', s:[[-40,'u'],[-40,'u'],[-8,'s'],[93,'s'],[-5,'d']]}
+ ]},
+{id:'g_d41_4', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 2:30 AM table',
+ playerIds:['p_bijay','p_ashu','p_nitesh','p_saram','p_ranj'],
+ totals:{p_bijay:124,p_ashu:61,p_nitesh:-205,p_saram:-139,p_ranj:159},
+ rounds:[
+  {n:1, w:'p_ranj', s:[[12,'s'],[-20,'u'],[-20,'u'],[-20,'u'],[48,'s']]},
+  {n:2, w:'p_ranj', s:[[-2,'s'],[-2,'s'],[-34,'u'],[-17,'s'],[55,'s']]},
+  {n:3, w:'p_bijay', s:[[44,'s'],[22,'s'],[-50,'u'],[-8,'s'],[-8,'s']]},
+  {n:4, w:'p_ranj', s:[[8,'s'],[6,'d'],[-49,'u'],[-49,'u'],[84,'s']]},
+  {n:5, w:'p_bijay', s:[[62,'s'],[55,'s'],[-52,'u'],[-45,'s'],[-20,'s']]}
+ ]},
+{id:'g_d41_5', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 7:44 PM table',
+ playerIds:['p_bijay','p_ritik','p_nitesh','p_sumit','p_bipin'],
+ totals:{p_bijay:-45,p_ritik:-31,p_nitesh:-26,p_sumit:-122,p_bipin:224},
+ rounds:[
+  {n:1, w:'p_bipin', s:[[-32,'u'],[-32,'u'],[-32,'u'],[-32,'u'],[128,'s']]},
+  {n:2, w:'p_bijay', s:[[46,'s'],[-6,'s'],[-26,'s'],[-48,'u'],[34,'s']]},
+  {n:3, w:'p_ritik', s:[[10,'s'],[44,'s'],[-37,'u'],[20,'s'],[-37,'u']]},
+  {n:4, w:'p_bipin', s:[[-32,'u'],[-32,'u'],[35,'s'],[-25,'s'],[54,'s']]},
+  {n:5, w:'p_nitesh', s:[[-37,'u'],[-5,'s'],[34,'s'],[-37,'u'],[45,'s']]}
+ ]},
+{id:'g_d41_6', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 8:41 PM table',
+ playerIds:['p_bijay','p_ritik','p_nitesh','p_sumit','p_bipin','p_sanka'],
+ totals:{p_bijay:63,p_ritik:116,p_nitesh:114,p_sumit:-190,p_bipin:-105,p_sanka:2},
+ rounds:[
+  {n:1, w:'p_sanka', s:[[-30,'u'],[-30,'u'],[-23,'s'],[-30,'u'],[-30,'u'],[143,'s']]},
+  {n:2, w:'p_nitesh', s:[[50,'s'],[20,'s'],[34,'s'],[-47,'u'],[-10,'s'],[-47,'u']]},
+  {n:3, w:'p_nitesh', s:[[-66,'u'],[-5,'s'],[146,'s'],[-59,'s'],[-29,'s'],[13,'s']]},
+  {n:4, w:'p_bijay', s:[[97,'s'],[-36,'s'],[-55,'u'],[12,'s'],[12,'s'],[-30,'s']]},
+  {n:5, w:'p_ritik', s:[[-61,'u'],[110,'s'],[66,'s'],[-12,'s'],[-61,'u'],[-42,'s']]},
+  {n:6, w:'p_ritik', s:[[73,'s'],[57,'s'],[-54,'u'],[-54,'u'],[13,'s'],[-35,'s']]}
+ ]},
+{id:'g_d41_7', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 8:46 PM table',
+ playerIds:['p_sami','p_shreya','p_dibi','p_reji','p_ashmita'],
+ totals:{p_sami:-133,p_shreya:-55,p_dibi:285,p_reji:121,p_ashmita:-218},
+ rounds:[
+  {n:1, w:'p_dibi', s:[[-20,'s'],[-77,'u'],[194,'s'],[-20,'s'],[-77,'u']]},
+  {n:2, w:'p_reji', s:[[-11,'s'],[14,'s'],[-11,'s'],[51,'s'],[-43,'u']]},
+  {n:3, w:'p_dibi', s:[[-18,'s'],[-68,'s'],[169,'s'],[-8,'s'],[-75,'u']]},
+  {n:4, w:'p_shreya', s:[[-25,'s'],[50,'s'],[-25,'s'],[25,'s'],[-25,'s']]},
+  {n:5, w:'p_shreya', s:[[-17,'u'],[68,'s'],[-17,'u'],[-17,'u'],[-17,'u']]},
+  {n:6, w:'p_ashmita', s:[[-42,'u'],[-42,'u'],[-25,'s'],[90,'s'],[19,'s']]}
+ ]},
+{id:'g_d41_8', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-05', note:'Dec 5, 10:04 PM table',
+ playerIds:['p_sami','p_shreya','p_dibi','p_reji','p_ranj'],
+ totals:{p_sami:13,p_shreya:14,p_dibi:-41,p_reji:43,p_ranj:-29},
+ rounds:[
+  {n:1, w:'p_shreya', s:[[-28,'u'],[112,'s'],[-28,'u'],[-28,'u'],[-28,'u']]},
+  {n:2, w:'p_reji', s:[[66,'s'],[-36,'u'],[-36,'u'],[42,'s'],[-36,'u']]},
+  {n:3, w:'p_dibi', s:[[-8,'s'],[-18,'s'],[22,'d'],[-3,'s'],[7,'s']]},
+  {n:4, w:'p_reji', s:[[-27,'u'],[-27,'u'],[-27,'u'],[76,'s'],[5,'s']]},
+  {n:5, w:'p_sami', s:[[10,'s'],[-17,'s'],[28,'s'],[-44,'u'],[23,'s']]}
+ ]},
+{id:'g_d41_9', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-06', note:'Dec 6, 4:58 PM table',
+ playerIds:['p_ashu','p_sandeep','p_nitesh','p_dibi','p_ranj'],
+ totals:{p_ashu:-63,p_sandeep:-6,p_nitesh:8,p_dibi:51,p_ranj:10},
+ rounds:[
+  {n:1, w:'p_dibi', s:[[-15,'s'],[15,'s'],[-37,'u'],[27,'s'],[10,'s']]},
+  {n:2, w:'p_dibi', s:[[-45,'u'],[-45,'u'],[62,'s'],[73,'s'],[-45,'u']]},
+  {n:3, w:'p_sandeep', s:[[-49,'u'],[72,'s'],[43,'s'],[-49,'u'],[-17,'s']]},
+  {n:4, w:'p_ashu', s:[[34,'s'],[-37,'u'],[-37,'u'],[20,'s'],[20,'s']]},
+  {n:5, w:'p_sandeep', s:[[12,'s'],[-11,'s'],[-23,'s'],[-20,'d'],[42,'s']]}
+ ]},
+{id:'g_d41_10', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-06', note:'Dec 6, 6:00 PM table',
+ playerIds:['p_ashu','p_sandeep','p_nitesh','p_shreya','p_ranj','p_sanka'],
+ totals:{p_ashu:199,p_sandeep:54,p_nitesh:-57,p_shreya:65,p_ranj:-43,p_sanka:-218},
+ rounds:[
+  {n:1, w:'p_ashu', s:[[51,'s'],[30,'s'],[-37,'u'],[30,'s'],[-37,'u'],[-37,'u']]},
+  {n:2, w:'p_nitesh', s:[[-8,'s'],[34,'s'],[72,'s'],[-45,'u'],[-45,'u'],[-8,'s']]},
+  {n:3, w:'p_nitesh', s:[[10,'s'],[-39,'u'],[79,'s'],[-39,'u'],[28,'s'],[-39,'u']]},
+  {n:4, w:'p_ashu', s:[[47,'s'],[-15,'s'],[-52,'u'],[57,'s'],[15,'s'],[-52,'u']]},
+  {n:5, w:'p_shreya', s:[[22,'s'],[40,'s'],[-56,'s'],[40,'s'],[22,'s'],[-68,'s']]},
+  {n:6, w:'p_ashu', s:[[77,'s'],[4,'s'],[-63,'u'],[22,'s'],[-26,'s'],[-14,'s']]}
+ ]},
+{id:'g_d41_11', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-06', note:'Dec 6, 9:12 PM table',
+ playerIds:['p_ashu','p_reji','p_nitesh','p_gaurab','p_ranj'],
+ totals:{p_ashu:-21,p_reji:-52,p_nitesh:-62,p_gaurab:133,p_ranj:2},
+ rounds:[
+  {n:1, w:'p_nitesh', s:[[-15,'u'],[-15,'u'],[60,'s'],[-15,'u'],[-15,'u']]},
+  {n:2, w:'p_reji', s:[[-13,'s'],[19,'s'],[-23,'s'],[62,'s'],[-45,'u']]},
+  {n:3, w:'p_reji', s:[[-56,'s'],[-1,'s'],[-56,'s'],[94,'s'],[19,'s']]},
+  {n:4, w:'p_ashu', s:[[97,'s'],[-41,'u'],[-41,'u'],[26,'s'],[-41,'u']]},
+  {n:5, w:'p_ranj', s:[[-34,'u'],[-14,'d'],[-2,'s'],[-34,'u'],[84,'s']]}
+ ]},
+{id:'g_d41_12', dayId:'day41', name:'Murder Round', variant:'murder', date:'2026-12-06', note:'Dec 6, 10:36 PM table',
+ playerIds:['p_ashu','p_dipesh','p_nitesh','p_sami','p_ranj'],
+ totals:{p_ashu:65,p_dipesh:20,p_nitesh:-77,p_sami:-77,p_ranj:69},
+ rounds:[
+  {n:1, w:'p_sami', s:[[17,'s'],[-40,'u'],[-40,'u'],[31,'s'],[32,'s']]},
+  {n:2, w:'p_ranj', s:[[5,'s'],[-27,'u'],[-27,'u'],[-27,'u'],[76,'s']]},
+  {n:3, w:'p_ashu', s:[[58,'s'],[-9,'s'],[-41,'u'],[-9,'s'],[1,'s']]},
+  {n:4, w:'p_dipesh', s:[[17,'s'],[71,'s'],[-40,'u'],[-40,'u'],[-8,'s']]},
+  {n:5, w:'p_nitesh', s:[[-32,'u'],[25,'s'],[71,'s'],[-32,'u'],[-32,'u']]}
  ]}
 ]};
