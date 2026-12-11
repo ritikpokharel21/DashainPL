@@ -95,7 +95,8 @@ days: [
   {id:'day38', label:'Day 38', date:'2026-11-23', note:'Nov 23', settled:true},
   {id:'day39', label:'Day 39', date:'2026-11-24', note:'Nov 24', settled:true},
   {id:'day40', label:'Day 40', date:'2026-11-25', note:'Nov 25', settled:true},
-  {id:'day41', label:'Day 41', date:'2026-12-06', note:'Dec 6', settled:true}
+  {id:'day41', label:'Day 41', date:'2026-12-06', note:'Dec 6', settled:true},
+  {id:'day42', label:'Day 42', date:'2026-12-10', note:'Dec 10', settled:true}
 ],
 games: [
 /* ---------- DAY 1 ---------- */
@@ -2088,5 +2089,19 @@ games: [
   {n:3, w:'p_ashu', s:[[58,'s'],[-9,'s'],[-41,'u'],[-9,'s'],[1,'s']]},
   {n:4, w:'p_dipesh', s:[[17,'s'],[71,'s'],[-40,'u'],[-40,'u'],[-8,'s']]},
   {n:5, w:'p_nitesh', s:[[-32,'u'],[25,'s'],[71,'s'],[-32,'u'],[-32,'u']]}
+ ]},
+{id:'g_d42_1', dayId:'day42', name:'Murder Round', variant:'murder', date:'2026-12-10', partial:true, note:'9:52 PM table (games 1-3 not in screenshot; totals complete)',
+ playerIds:['p_ashu','p_dibi','p_nitesh','p_amrit','p_ranj','p_sandeep'],
+ totals:{p_ashu:184,p_dibi:396,p_nitesh:-350,p_amrit:-95,p_ranj:-230,p_sandeep:95},
+ rounds:[
+  {n:4, w:'p_sandeep', s:[[69,'s'],[9,'s'],[-58,'u'],[-33,'s'],[-58,'u'],[71,'s']]},
+  {n:5, w:'p_amrit', s:[[25,'s'],[-42,'u'],[-42,'u'],[57,'s'],[-35,'s'],[37,'s']]},
+  {n:6, w:'p_dibi', s:[[27,'s'],[59,'s'],[-33,'s'],[-40,'u'],[27,'s'],[-40,'u']]},
+  {n:7, w:'p_sandeep', s:[[-3,'s'],[-40,'u'],[-33,'s'],[-40,'u'],[15,'s'],[101,'s']]},
+  {n:8, w:'p_amrit', s:[[75,'s'],[-34,'u'],[-27,'s'],[54,'s'],[-34,'u'],[-34,'u']]},
+  {n:9, w:'p_dibi', s:[[-27,'u'],[128,'s'],[-27,'u'],[-27,'u'],[-20,'s'],[-27,'u']]},
+  {n:10, w:'p_amrit', s:[[-5,'s'],[55,'s'],[-54,'u'],[56,'s'],[-17,'s'],[-35,'s']]},
+  {n:11, w:'p_ashu', s:[[-6,'s'],[60,'s'],[-12,'s'],[-42,'s'],[6,'s'],[-6,'s']]},
+  {n:12, w:'p_dibi', s:[[-34,'s'],[123,'s'],[-16,'s'],[-34,'s'],[-53,'u'],[14,'s']]}
  ]}
 ]};
