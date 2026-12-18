@@ -47,7 +47,6 @@ players: [
     {id:'p_abin', zelle:'(225) 441-1070', name:'Abin', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
     {id:'p_hari', name:'Hari', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
     {id:'p_gaurab', name:'Gaurab', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
-{id:'p_vijay', name:'Vijay', title:'Debutant 🆕', emoji:'🆕', pattern:'', strength:'', weakness:''},
 ],
 couples: [
   ['p_reji','p_ritik'],
@@ -2122,29 +2121,29 @@ games: [
   {n:20, w:'p_arun', s:[[-39,'u'],[18,'s'],[82,'s'],[-22,'s'],[-39,'u']]}
  ]},
 {id:'g_d44_1', dayId:'day44', name:'Murder Round', variant:'murder', date:'2026-12-16', partial:true, note:'9:27 PM table (games 1-2 not in screenshot; totals complete)',
- playerIds:['p_ashu','p_sandeep','p_nitesh','p_vijay','p_ranj'],
- totals:{p_ashu:-187,p_sandeep:299,p_nitesh:109,p_vijay:-4,p_ranj:-217},
+ playerIds:['p_ashu','p_sandeep','p_nitesh','p_bijay','p_ranj'],
+ totals:{p_ashu:-187,p_sandeep:299,p_nitesh:109,p_bijay:-4,p_ranj:-217},
  rounds:[
-  {n:3, w:'p_vijay', s:[[-67,'s'],[83,'s'],[33,'s'],[8,'s'],[-57,'s']]},
+  {n:3, w:'p_bijay', s:[[-67,'s'],[83,'s'],[33,'s'],[8,'s'],[-57,'s']]},
   {n:4, w:'p_ranj', s:[[-35,'u'],[-3,'s'],[-35,'u'],[-35,'u'],[108,'s']]},
   {n:5, w:'p_nitesh', s:[[-18,'s'],[72,'s'],[9,'s'],[-28,'s'],[-35,'u']]},
-  {n:6, w:'p_vijay', s:[[-23,'s'],[117,'s'],[-65,'u'],[14,'s'],[-43,'s']]},
-  {n:7, w:'p_vijay', s:[[-52,'u'],[-52,'u'],[40,'s'],[56,'s'],[8,'d']]},
+  {n:6, w:'p_bijay', s:[[-23,'s'],[117,'s'],[-65,'u'],[14,'s'],[-43,'s']]},
+  {n:7, w:'p_bijay', s:[[-52,'u'],[-52,'u'],[40,'s'],[56,'s'],[8,'d']]},
   {n:8, w:'p_ashu', s:[[31,'s'],[-48,'s'],[127,'s'],[-55,'u'],[-55,'u']]},
   {n:9, w:'p_ashu', s:[[38,'s'],[3,'s'],[-22,'s'],[3,'s'],[-22,'s']]},
   {n:10, w:'p_sandeep', s:[[-41,'u'],[97,'s'],[-41,'u'],[26,'s'],[-41,'u']]}
  ]},
 {id:'g_d44_2', dayId:'day44', name:'Murder Round', variant:'murder', date:'2026-12-16', partial:true, note:'11:16 PM table (games 1-11 not in screenshot; totals complete)',
- playerIds:['p_ashu','p_saram','p_nitesh','p_vijay','p_ranj'],
- totals:{p_ashu:22,p_saram:145,p_nitesh:-104,p_vijay:-16,p_ranj:-47},
+ playerIds:['p_ashu','p_saram','p_nitesh','p_bijay','p_ranj'],
+ totals:{p_ashu:22,p_saram:145,p_nitesh:-104,p_bijay:-16,p_ranj:-47},
  rounds:[
   {n:12, w:'p_saram', s:[[26,'s'],[3,'s'],[-34,'s'],[-51,'u'],[56,'s']]},
   {n:13, w:'p_ranj', s:[[-11,'s'],[4,'s'],[-36,'s'],[14,'s'],[29,'s']]},
   {n:14, w:'p_ashu', s:[[85,'s'],[-22,'s'],[3,'s'],[-12,'s'],[-54,'u']]},
   {n:15, w:'p_ashu', s:[[57,'s'],[-32,'s'],[-39,'u'],[53,'s'],[-39,'u']]},
   {n:16, w:'p_ashu', s:[[80,'s'],[-7,'s'],[8,'s'],[-32,'s'],[-49,'u']]},
-  {n:17, w:'p_vijay', s:[[46,'s'],[-19,'s'],[31,'s'],[3,'s'],[-61,'u']]},
-  {n:18, w:'p_vijay', s:[[-26,'s'],[-58,'u'],[49,'s'],[86,'s'],[-51,'s']]},
+  {n:17, w:'p_bijay', s:[[46,'s'],[-19,'s'],[31,'s'],[3,'s'],[-61,'u']]},
+  {n:18, w:'p_bijay', s:[[-26,'s'],[-58,'u'],[49,'s'],[86,'s'],[-51,'s']]},
   {n:19, w:'p_saram', s:[[-34,'u'],[15,'s'],[-2,'s'],[23,'s'],[-2,'s']]},
   {n:20, w:'p_saram', s:[[-3,'s'],[51,'s'],[-35,'u'],[22,'s'],[-35,'u']]}
  ]}
