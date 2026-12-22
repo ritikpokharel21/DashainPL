@@ -98,7 +98,8 @@ days: [
   {id:'day41', label:'Day 41', date:'2026-12-06', note:'Dec 6', settled:true},
   {id:'day42', label:'Day 42', date:'2026-12-10', note:'Dec 10', settled:true},
   {id:'day43', label:'Day 43', date:'2026-12-12', note:'Dec 12', settled:true},
-  {id:'day44', label:'Day 44', date:'2026-12-16', note:'Dec 16', settled:true}
+  {id:'day44', label:'Day 44', date:'2026-12-16', note:'Dec 16', settled:true},
+  {id:'day45', label:'Day 45', date:'2026-12-21', note:'Dec 19-21', settled:true}
 ],
 games: [
 /* ---------- DAY 1 ---------- */
@@ -2146,5 +2147,47 @@ games: [
   {n:18, w:'p_bijay', s:[[-26,'s'],[-58,'u'],[49,'s'],[86,'s'],[-51,'s']]},
   {n:19, w:'p_saram', s:[[-34,'u'],[15,'s'],[-2,'s'],[23,'s'],[-2,'s']]},
   {n:20, w:'p_saram', s:[[-3,'s'],[51,'s'],[-35,'u'],[22,'s'],[-35,'u']]}
+ ]},
+{id:'g_d45_1', dayId:'day45', name:'Murder Round', variant:'murder', date:'2026-12-19', partial:true, note:'8:50 PM table (games 1-3 not in screenshot; totals complete)',
+ playerIds:['p_dibi','p_amrit','p_sujan','p_anish','p_ranj','p_nitesh'],
+ totals:{p_dibi:415,p_amrit:111,p_sujan:-123,p_anish:-10,p_ranj:-248,p_nitesh:-145},
+ rounds:[
+  {n:4, w:'p_nitesh', s:[[135,'s'],[-57,'s'],[21,'s'],[-21,'s'],[-76,'u'],[-2,'s']]},
+  {n:5, w:'p_amrit', s:[[-20,'u'],[100,'s'],[-20,'u'],[-20,'u'],[-20,'u'],[-20,'u']]},
+  {n:6, w:'p_ranj', s:[[-30,'u'],[-30,'u'],[55,'s'],[-30,'u'],[65,'s'],[-30,'u']]},
+  {n:7, w:'p_anish', s:[[-7,'s'],[-44,'u'],[-44,'u'],[55,'s'],[-13,'s'],[53,'s']]},
+  {n:8, w:'p_amrit', s:[[20,'s'],[64,'s'],[-10,'s'],[20,'s'],[-47,'u'],[-47,'u']]},
+  {n:9, w:'p_dibi', s:[[110,'s'],[-49,'u'],[-12,'s'],[0,'s'],[0,'s'],[-49,'u']]},
+  {n:10, w:'p_dibi', s:[[55,'s'],[132,'s'],[-60,'s'],[-60,'s'],[-67,'u'],[0,'s']]},
+  {n:11, w:'p_anish', s:[[-41,'u'],[-41,'u'],[-41,'u'],[47,'s'],[56,'s'],[20,'s']]},
+  {n:12, w:'p_nitesh', s:[[45,'s'],[39,'s'],[-40,'u'],[-40,'u'],[-40,'u'],[36,'s']]}
+ ]},
+{id:'g_d45_2', dayId:'day45', name:'Murder Round', variant:'murder', date:'2026-12-19', partial:true, note:'11:21 PM table (games 1-3 not in screenshot; totals complete)',
+ playerIds:['p_sandeep','p_amrit','p_sujan','p_anish','p_ashu','p_nitesh'],
+ totals:{p_sandeep:195,p_amrit:-3,p_sujan:-123,p_anish:-249,p_ashu:114,p_nitesh:66},
+ rounds:[
+  {n:4, w:'p_sujan', s:[[-53,'s'],[104,'s'],[64,'s'],[-53,'s'],[-16,'s'],[-46,'s']]},
+  {n:5, w:'p_sujan', s:[[12,'s'],[-37,'u'],[136,'s'],[-37,'u'],[-37,'u'],[-37,'u']]},
+  {n:6, w:'p_nitesh', s:[[-13,'s'],[5,'s'],[-1,'s'],[-50,'u'],[-50,'u'],[109,'s']]},
+  {n:7, w:'p_anish', s:[[55,'s'],[-24,'u'],[-24,'u'],[41,'s'],[-24,'u'],[-24,'u']]},
+  {n:8, w:'p_anish', s:[[-37,'u'],[-37,'u'],[-37,'u'],[118,'s'],[-37,'u'],[30,'s']]},
+  {n:9, w:'p_sandeep', s:[[126,'s'],[-52,'u'],[-52,'u'],[-52,'u'],[15,'s'],[15,'s']]},
+  {n:10, w:'p_nitesh', s:[[32,'s'],[-28,'s'],[-35,'u'],[-35,'u'],[-35,'u'],[101,'s']]},
+  {n:11, w:'p_amrit', s:[[-12,'s'],[168,'s'],[-72,'s'],[-42,'s'],[-30,'s'],[-12,'s']]},
+  {n:12, w:'p_nitesh', s:[[62,'s'],[-35,'u'],[2,'s'],[-35,'u'],[-28,'s'],[34,'s']]}
+ ]},
+{id:'g_d45_3', dayId:'day45', name:'Murder Round', variant:'murder', date:'2026-12-21', partial:true, note:'9:56 PM table (games 1-6 not in screenshot; totals complete)',
+ playerIds:['p_sandeep','p_bijay','p_ranj','p_ashu','p_nitesh'],
+ totals:{p_sandeep:34,p_bijay:224,p_ranj:-9,p_ashu:-96,p_nitesh:-153},
+ rounds:[
+  {n:7, w:'p_nitesh', s:[[0,'s'],[-47,'u'],[60,'s'],[-47,'u'],[34,'s']]},
+  {n:8, w:'p_ashu', s:[[37,'s'],[-45,'u'],[-13,'s'],[66,'s'],[-45,'u']]},
+  {n:9, w:'p_sandeep', s:[[79,'s'],[60,'s'],[-25,'s'],[-57,'u'],[-57,'u']]},
+  {n:10, w:'p_ashu', s:[[-36,'u'],[-19,'s'],[-36,'u'],[100,'s'],[-9,'s']]},
+  {n:11, w:'p_ranj', s:[[38,'s'],[-37,'s'],[45,'s'],[-44,'u'],[-2,'s']]},
+  {n:12, w:'p_nitesh', s:[[-18,'u'],[-18,'u'],[-18,'u'],[-18,'u'],[72,'s']]},
+  {n:13, w:'p_bijay', s:[[-3,'s'],[37,'s'],[-3,'s'],[-53,'s'],[22,'s']]},
+  {n:14, w:'p_bijay', s:[[-49,'u'],[95,'s'],[-7,'s'],[-17,'s'],[-22,'s']]},
+  {n:15, w:'p_bijay', s:[[45,'s'],[42,'s'],[-20,'s'],[-5,'s'],[-62,'u']]}
  ]}
 ]};
